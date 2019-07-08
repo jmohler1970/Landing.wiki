@@ -1,6 +1,6 @@
 # Disclaimer:
 
-This does not represent the browser version policy of any current employer or any past employer. It just illustrates the type issues that arise with older browsers being used.
+This does not represent the browser version policy of any current employer or any past employer. Nor am I singling out Microsoft products. This can apply to any company's product. I am just illustrating the type issues that arise with older browsers being used.
 
 # My home development is awesome.
 
